@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="amarelo_boot">#F8D802</color>
+    <style name="Theme.Luspicy.Boot" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/amarelo_boot</item>
+    </style>
+</resources>
