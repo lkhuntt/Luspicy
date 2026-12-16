@@ -200,6 +200,62 @@ enum class TemaApp(
         ehEscuro = true,
         corFundoPreview = Color(0xFF000000),
         corDestaquePreview = Color(0xFF5F0027)
+    ),
+    AZUL_CLARO(
+        id = "azul_claro",
+        titulo = "Azul Claro",
+        descricao = "Modo claro • Branco com destaque azul vibrante",
+        ehEscuro = false,
+        corFundoPreview = Color(0xFFF0F4F8),
+        corDestaquePreview = Color(0xFF0066CC)
+    ),
+    AZUL_ESCURO(
+        id = "azul_escuro",
+        titulo = "Azul Escuro",
+        descricao = "Modo escuro • Azul profundo com destaque azul elétrico",
+        ehEscuro = true,
+        corFundoPreview = Color(0xFF0A1128),
+        corDestaquePreview = Color(0xFF3385FF)
+    ),
+    ROSA_CLARO(
+        id = "rosa_claro",
+        titulo = "Rosa Claro",
+        descricao = "Modo claro • Branco rosado com destaque rosa",
+        ehEscuro = false,
+        corFundoPreview = Color(0xFFFFF5F8),
+        corDestaquePreview = Color(0xFFE91E63)
+    ),
+    ROSA_ESCURO(
+        id = "rosa_escuro",
+        titulo = "Rosa Escuro",
+        descricao = "Modo escuro • Preto com destaque rosa choque",
+        ehEscuro = true,
+        corFundoPreview = Color(0xFF120C10),
+        corDestaquePreview = Color(0xFFFF4081)
+    ),
+    LARANJA_CLARO(
+        id = "laranja_claro",
+        titulo = "Laranja Claro",
+        descricao = "Modo claro • Branco com destaque laranja",
+        ehEscuro = false,
+        corFundoPreview = Color(0xFFFFFAF5),
+        corDestaquePreview = Color(0xFFFF6F00)
+    ),
+    LARANJA_ESCURO(
+        id = "laranja_escuro",
+        titulo = "Laranja Escuro",
+        descricao = "Modo escuro • Preto com destaque laranja fogo",
+        ehEscuro = true,
+        corFundoPreview = Color(0xFF140D08),
+        corDestaquePreview = Color(0xFFFF9100)
+    ),
+    TERRA(
+        id = "terra",
+        titulo = "Terra",
+        descricao = "Modo escuro • Preto puro com destaque verde terra (#30503A)",
+        ehEscuro = true,
+        corFundoPreview = Color(0xFF000000),
+        corDestaquePreview = Color(0xFF30503A)
     );
 
     companion object {
@@ -356,6 +412,139 @@ private val TemaDarkGhost = darkColorScheme(
     outlineVariant = Color(0xFF2A2A2A)
 )
 
+private val TemaAzulClaro = lightColorScheme(
+    primary = Color(0xFF0066CC),
+    onPrimary = Color(0xFFFFFFFF),
+    primaryContainer = Color(0xFFD6EEF9),
+    onPrimaryContainer = Color(0xFF002244),
+    secondary = Color(0xFF0088CC),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFFE0F2FA),
+    onSecondaryContainer = Color(0xFF002244),
+    background = Color(0xFFF0F4F8),
+    onBackground = Color(0xFF0F172A),
+    surface = Color(0xFFFFFFFF),
+    onSurface = Color(0xFF0F172A),
+    surfaceVariant = Color(0xFFE2E8F0),
+    onSurfaceVariant = Color(0xFF475569),
+    outline = Color(0xFFCBD5E1),
+    outlineVariant = Color(0xFFE2E8F0)
+)
+
+private val TemaAzulEscuro = darkColorScheme(
+    primary = Color(0xFF3385FF),
+    onPrimary = Color(0xFF0A1128),
+    primaryContainer = Color(0xFF0D2554),
+    onPrimaryContainer = Color(0xFFD6EEF9),
+    secondary = Color(0xFF66A3FF),
+    onSecondary = Color(0xFF0A1128),
+    secondaryContainer = Color(0xFF162A52),
+    onSecondaryContainer = Color(0xFFE0F2FA),
+    background = Color(0xFF0A1128),
+    onBackground = Color(0xFFF1F5F9),
+    surface = Color(0xFF111C3A),
+    onSurface = Color(0xFFF1F5F9),
+    surfaceVariant = Color(0xFF1B2A4E),
+    onSurfaceVariant = Color(0xFF94A3B8),
+    outline = Color(0xFF2E4372),
+    outlineVariant = Color(0xFF1E335C)
+)
+
+private val TemaRosaClaro = lightColorScheme(
+    primary = Color(0xFFE91E63),
+    onPrimary = Color(0xFFFFFFFF),
+    primaryContainer = Color(0xFFFFD9E4),
+    onPrimaryContainer = Color(0xFF3B071A),
+    secondary = Color(0xFFC2185B),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFFFFD9E4),
+    onSecondaryContainer = Color(0xFF3B071A),
+    background = Color(0xFFFFF5F8),
+    onBackground = Color(0xFF2B1620),
+    surface = Color(0xFFFFFFFF),
+    onSurface = Color(0xFF2B1620),
+    surfaceVariant = Color(0xFFFCE4EC),
+    onSurfaceVariant = Color(0xFF7B5262),
+    outline = Color(0xFFE0B0C4),
+    outlineVariant = Color(0xFFF5D6E3)
+)
+
+private val TemaRosaEscuro = darkColorScheme(
+    primary = Color(0xFFFF4081),
+    onPrimary = Color(0xFF120C10),
+    primaryContainer = Color(0xFF520023),
+    onPrimaryContainer = Color(0xFFFFD9E4),
+    secondary = Color(0xFFFF6699),
+    onSecondary = Color(0xFF120C10),
+    secondaryContainer = Color(0xFF471328),
+    onSecondaryContainer = Color(0xFFFFD9E4),
+    background = Color(0xFF120C10),
+    onBackground = Color(0xFFFCE4EC),
+    surface = Color(0xFF1A1217),
+    onSurface = Color(0xFFFCE4EC),
+    surfaceVariant = Color(0xFF261923),
+    onSurfaceVariant = Color(0xFFD1A1B4),
+    outline = Color(0xFF6B2440),
+    outlineVariant = Color(0xFF421828)
+)
+
+private val TemaLaranjaClaro = lightColorScheme(
+    primary = Color(0xFFFF6F00),
+    onPrimary = Color(0xFFFFFFFF),
+    primaryContainer = Color(0xFFFFE0B2),
+    onPrimaryContainer = Color(0xFF331400),
+    secondary = Color(0xFFF57C00),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFFFFE0B2),
+    onSecondaryContainer = Color(0xFF331400),
+    background = Color(0xFFFFFAF5),
+    onBackground = Color(0xFF2C180B),
+    surface = Color(0xFFFFFFFF),
+    onSurface = Color(0xFF2C180B),
+    surfaceVariant = Color(0xFFFFEBD6),
+    onSurfaceVariant = Color(0xFF8C5E3C),
+    outline = Color(0xFFE8C2A0),
+    outlineVariant = Color(0xFFF7DEC8)
+)
+
+private val TemaLaranjaEscuro = darkColorScheme(
+    primary = Color(0xFFFF9100),
+    onPrimary = Color(0xFF140D08),
+    primaryContainer = Color(0xFF522800),
+    onPrimaryContainer = Color(0xFFFFE0B2),
+    secondary = Color(0xFFFFAB40),
+    onSecondary = Color(0xFF140D08),
+    secondaryContainer = Color(0xFF472300),
+    onSecondaryContainer = Color(0xFFFFE0B2),
+    background = Color(0xFF140D08),
+    onBackground = Color(0xFFFFEBD6),
+    surface = Color(0xFF1F140D),
+    onSurface = Color(0xFFFFEBD6),
+    surfaceVariant = Color(0xFF2E1C12),
+    onSurfaceVariant = Color(0xFFD6B094),
+    outline = Color(0xFF703A08),
+    outlineVariant = Color(0xFF422104)
+)
+
+private val TemaTerra = darkColorScheme(
+    primary = Color(0xFF30503A),
+    onPrimary = Color(0xFFFFFFFF),
+    primaryContainer = Color(0xFF1E3626),
+    onPrimaryContainer = Color(0xFFD4EAD9),
+    secondary = Color(0xFF4E8962),
+    onSecondary = Color(0xFFFFFFFF),
+    secondaryContainer = Color(0xFF16221A),
+    onSecondaryContainer = Color(0xFFD4EAD9),
+    background = Color(0xFF000000),
+    onBackground = Color(0xFFE8EFEA),
+    surface = Color(0xFF0D1410),
+    onSurface = Color(0xFFE8EFEA),
+    surfaceVariant = Color(0xFF16221A),
+    onSurfaceVariant = Color(0xFFA3B8A9),
+    outline = Color(0xFF30503A),
+    outlineVariant = Color(0xFF1C2C21)
+)
+
 private fun esquemaCoresPara(tema: TemaApp) = when (tema) {
     TemaApp.PRETO_BRANCO -> TemaPretoBranco
     TemaApp.AMARELO_BRANCO -> TemaAmareloBranco
@@ -364,6 +553,13 @@ private fun esquemaCoresPara(tema: TemaApp) = when (tema) {
     TemaApp.OCEANO -> TemaOceano
     TemaApp.ROXO_NOTURNO -> TemaRoxoNoturno
     TemaApp.DARK_GHOST -> TemaDarkGhost
+    TemaApp.AZUL_CLARO -> TemaAzulClaro
+    TemaApp.AZUL_ESCURO -> TemaAzulEscuro
+    TemaApp.ROSA_CLARO -> TemaRosaClaro
+    TemaApp.ROSA_ESCURO -> TemaRosaEscuro
+    TemaApp.LARANJA_CLARO -> TemaLaranjaClaro
+    TemaApp.LARANJA_ESCURO -> TemaLaranjaEscuro
+    TemaApp.TERRA -> TemaTerra
 }
 
 private fun lerPastaSalva(context: Context): String {
